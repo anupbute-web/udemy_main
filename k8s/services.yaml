@@ -16,7 +16,7 @@ spec:
       containers:
         - name: api-gateway
           image: vfftj1/api-gateway:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           command: ["node", "app.js"]
           ports:
             - containerPort: 4040      # <-- Tera API Gateway port
@@ -91,7 +91,7 @@ spec:
       containers:
         - name: auth-service
           image: vfftj1/auth-service:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           command: ["node", "app.js"]
           ports:
             - containerPort: 4041      # <-- Auth HTTP port
@@ -177,7 +177,7 @@ spec:
       containers:
         - name: user-service
           image: vfftj1/user-service:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           command: ["node", "app.js"]
           ports:
             - containerPort: 4043      # <-- User HTTP port
@@ -263,7 +263,7 @@ spec:
       containers:
         - name: home-service
           image: vfftj1/home-service:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           command: ["node", "app.js"]
           ports:
             - containerPort: 4042      # <-- Course HTTP port
@@ -349,7 +349,7 @@ spec:
       containers:
         - name: payment-service
           image: vfftj1/payment-service:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           command: ["node", "app.js"]
           ports:
             - containerPort: 4045      # <-- Payment HTTP port
@@ -435,7 +435,7 @@ spec:
       containers:
         - name: note-service
           image: vfftj1/note-service:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
           command: ["node", "app.js"]
           ports:
             - containerPort: 4046      # <-- Note HTTP port
