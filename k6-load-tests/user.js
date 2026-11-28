@@ -1,6 +1,7 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 import { randomString } from 'https://jslib.k6.io/k6-utils/1.2.0/index.js';
+import { INTERNAL_IP } from './co';
 
 // Test Configuration for Student Flow with Per-Route Latency Breakdown
 export const options = {
@@ -28,7 +29,7 @@ export const options = {
     },
 };
 
-const GATEWAY_URL = 'http://localhost:30000';
+const GATEWAY_URL = `http://${INTERNAL_IP}:30000`;
 const HEADERS = { 
     'Content-Type': 'application/json',
     'Connection': 'keep-alive'
