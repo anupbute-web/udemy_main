@@ -1,7 +1,4 @@
-import dotenv from "dotenv";
-dotenv.config();
-
-const INTERNAL_IP = process.env.INTERNAL_IP;
+const INTERNAL_IP = __ENV.INTERNAL_IP;
 
 export{
     INTERNAL_IP
