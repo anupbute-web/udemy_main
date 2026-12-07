@@ -1,5 +1,5 @@
-const INTERNAL_IP = '34.27.42.213' || __ENV.INTERNAL_IP;
+const INTERNAL_IP = __ENV.INTERNAL_IP || '34.31.53.17';
 
-export{
+export {
     INTERNAL_IP
-}
+};
